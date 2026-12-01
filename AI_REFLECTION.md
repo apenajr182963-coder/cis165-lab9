@@ -2,7 +2,7 @@ I used ChatGPT to help me understand the instructions,
 review the C++ reversing logic, and organize my testing
 plan.
 One important decision I made was to use a temporary variable when switching the values at opposite ends of the array. I used this approach because it follows the course requirements and allows the original array to be changed without creating another array.
-One test I performed was
+One test I performed was Final random array.
 The starting array was 
 The expected result was
 The actual result was 
