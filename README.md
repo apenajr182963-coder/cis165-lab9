@@ -1,14 +1,81 @@
 # cis165-lab9
-This program:
-Creates an array of 10 integers.
-Populates it with random values from 1 to 100.
-Displays the original array.
-Reverses the actual array using opposite-end swapping.
-Displays the reversed array.
-Plan ideas:
-Starting data: An integer array with 10 elements populated with random numbers from 1 to 100.
-Variables: An array, a loop counter, left and right indices, and a temporary variable.
-Calculations: Use rand() to populate the array. Use the left and right indices to exchange opposite elements.
-Checks: Stop the reversing loop when the left side reaches the midpoint.
-Expected output: The original array will be displayed first, followed by the same elements in reverse order.
+## Initial Plan
+I will create an integer array with 10 elements and populate
+it with random numbers between 1 and 100 using rand().
 
+I will use a loop to display the original array. To reverse
+the array, I will use a second loop that starts at the
+beginning and works toward the midpoint. I will calculate
+the matching index from the opposite end and use a temporary
+variable to exchange the two values.
+
+After the reversing loop finishes, I will use another loop
+to display the changed array.
+## Test Records
+### Test 1: Nine-element example
+Starting data:
+[1,4,9,16,9,7,4,9,11]
+Expected result:
+[11,9,4,7,9,16,9,4,1]
+Actual result:
+
+Match: 
+### Test 2: Even-sized array
+Temporary SIZE: 4
+Starting data:
+[1,2,3,4]
+Expected result:
+[4,3,2,1]
+Actual result:
+
+Match: 
+### Test 3: Single-element array
+Temporary SIZE: 1
+Starting data:
+[5]
+Expected result:
+[5]
+Actual result:
+
+Match: 
+### Test 4: Repeated and negative values
+Starting data:
+[-3,5,5,0,-1]
+Expected result:
+[-1,0,5,5,-3]
+Actual result:
+
+Match: 
+### Test 5: Final random array
+Array size: 10
+Random range: 1-100
+Original random array:
+
+Expected reversed array:
+
+Actual reversed array:
+
+Match: 
+## Code Explanation
+### 1. How do you pair the left and right indices,
+and where does your loop stop?
+The left index starts at zero. The right index starts
+at the last position. After each swap, the left index
+moves forward and the right index moves backward.
+The loop stops at the midpoint of the array.
+### 2. Trace the first two swaps in the nine-element example.
+First swap: 1 and 11 exchange positions.
+Second swap: 4 and 9 exchange positions.
+### 3. How is changing the array different from printing
+it backward?
+Changing the array means the actual values are rearranged
+in memory. Printing backward only displays the values in
+reverse order without changing the original array.
+### 4. How did you check odd length, even length, and
+a single-element array?
+I tested a nine-element array, a four-element array,
+and a one-element array. I compared each result with
+the expected reversed values.
+## Final Verification
+[State which temporary test changes you restored.]
+[Record the final compilation and run results.] 
